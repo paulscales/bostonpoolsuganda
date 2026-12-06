@@ -1,0 +1,6 @@
+{
+  "name": "Boston Pools — Swimming Pool Construction & Civil Engineering",
+  "description": "Boston Pools designs and builds swimming pools, spas, fountains, decks, waterproofing, and custom civil construction projects. Call 0701 380964.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

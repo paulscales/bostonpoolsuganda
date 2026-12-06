@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --bg-white: #FFFFFF;
+  --bg-surface: #F3F6FA;
+  --border-subtle: #E2E8F0;
+  --text-heading: #0A2240;
+  --text-body: #475569;
+  --text-muted: #64748B;
+  --brand-navy: #071E3D;
+  --brand-navy-hover: #0C2B54;
+  --brand-blue: #0057B8;
+  --brand-blue-hover: #004696;
+  --brand-blue-bright: #0B6CE0;
+  --accent-star: #FACC15;
+
+  --font-display: 'Barlow Condensed', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--text-heading);
+    background-color: var(--bg-white);
+    scroll-behavior: smooth;
+    font-feature-settings: "zero" 0;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    font-feature-settings: "zero" 0;
+  }
+
+  body {
+    font-family: var(--font-body);
+    overflow-x: hidden;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (min-width: 1024px) {
+  .hero-diagonal-wedge {
+    clip-path: polygon(0 0, 64% 0, 50% 100%, 0 100%);
+  }
+
+  .hero-diagonal-edge {
+    clip-path: polygon(63.4% 0, 64.6% 0, 50.6% 100%, 49.4% 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
